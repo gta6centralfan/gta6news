@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GTA 6 News | Latest Updates, Leaks, Trailers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Live GTA 6 updates: official news, trailers, leaks, release info, and curated community highlights.">
+  <meta property="og:title" content="GTA 6 News">
+  <meta property="og:description" content="Latest GTA 6 news, leaks, and official updates.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preload" as="image" href="assets/img/hero.jpg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <!-- Optional: icon library (can remove if offline only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="site-header glass">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <img src="assets/img/logo.svg" alt="GTA6 News" class="logo">
+        <span>GTA6 News</span>
+      </a>
+      <nav>
+        <a href="#latest" class="nav-link">Latest</a>
+        <a href="#official" class="nav-link">Official</a>
+        <a href="#leaks" class="nav-link">Leaks</a>
+        <a href="#community" class="nav-link">Community</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content container">
+        <h1>Grand Theft Auto VI — Live Updates</h1>
+        <p class="subtitle">Curated official news, verified rumors, and highlights — updated daily.</p>
+        <div class="cta">
+          <a href="#latest" class="btn primary"><i class="fa-solid fa-bolt"></i> See Latest</a>
+          <a href="#subscribe" class="btn ghost"><i class="fa-regular fa-bell"></i> Subscribe</a>
+        </div>
+      </div>
+      <img src="assets/img/hero.jpg" alt="" class="hero-bg" loading="eager">
+    </section>
+
+    <section class="tabs container">
+      <button data-tab="latest" class="tab active"><i class="fa-solid fa-clock-rotate-left"></i> Latest</button>
+      <button data-tab="official" class="tab"><i class="fa-solid fa-circle-check"></i> Official</button>
+      <button data-tab="leaks" class="tab"><i class="fa-solid fa-user-ninja"></i> Leaks</button>
+      <button data-tab="community" class="tab"><i class="fa-solid fa-users"></i> Community</button>
+    </section>
+
+    <section class="feed container" id="feed">
+      <!-- Cards injected by app.js -->
+      <div class="skeleton-grid" id="skeleton">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+    </section>
+
+    <section class="newsletter container" id="subscribe">
+      <div class="panel glass">
+        <h2>Get updates in your inbox</h2>
+        <p>No spam. Only major GTA 6 updates and official announcements.</p>
+        <form id="subscribe-form" class="inline-form" onsubmit="event.preventDefault(); alert('Subscribed (demo)'); this.reset();">
+          <input type="email" placeholder="Email address" required>
+          <button class="btn primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="about container" id="about">
+      <div class="panel">
+        <h2>About This Site</h2>
+        <p>This is a community-built, fast, and ad-free GTA 6 news hub. Content is curated and tagged: Official, Leaks (rumors flagged), and Community highlights. Update content by editing data/news.json.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>GTA6 News</h3>
+        <p>Unofficial fan site. Not affiliated with Rockstar Games.</p>
+      </div>
+      <div>
+        <h3>Sections</h3>
+        <ul class="list">
+          <li><a href="#latest">Latest</a></li>
+          <li><a href="#official">Official</a></li>
+          <li><a href="#leaks">Leaks</a></li>
+          <li><a href="#community">Community</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <ul class="social">
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://x.com" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container copyright">
+      <span>© <span id="year"></span> GTA6 News — Fan Project</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/router.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

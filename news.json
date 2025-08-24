@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "title": "Rockstar shares new GTA 6 tease on social",
+      "excerpt": "Short clip hints at Vice City skyline with neon reflections.",
+      "category": "official",
+      "date": "2025-07-29",
+      "image": "assets/img/placeholders/tease-vice.jpg",
+      "url": "https://twitter.com/rockstargames",
+      "source": { "name": "Rockstar Games" },
+      "readTime": "1 min"
+    },
+    {
+      "id": "2",
+      "title": "Alleged map leak shows expanded islands",
+      "excerpt": "Rumor suggests multiple explorable keys and improved wetlands.",
+      "category": "leaks",
+      "date": "2025-08-15",
+      "image": "assets/img/placeholders/map-leak.jpg",
+      "url": "#",
+      "source": { "name": "Community Rumor" },
+      "readTime": "2 min"
+    },
+    {
+      "id": "3",
+      "title": "Community mod recreates trailer scene in GTA V",
+      "excerpt": "A stunning remake using advanced lighting and path tracing.",
+      "category": "community",
+      "date": "2025-08-10",
+      "image": "assets/img/placeholders/community-trailer.jpg",
+      "url": "https://youtube.com",
+      "source": { "name": "YouTube" },
+      "readTime": "3 min"
+    },
+    {
+      "id": "4",
+      "title": "Take-Two earnings call mentions GTA VI marketing beats",
+      "excerpt": "Executives outline timeline for promotional phases.",
+      "category": "official",
+      "date": "2025-08-05",
+      "image": "assets/img/placeholders/ttwo-call.jpg",
+      "url": "#",
+      "source": { "name": "Earnings Call" },
+      "readTime": "2 min"
+    }
+  ]
+}
